@@ -1,7 +1,7 @@
 
 import java.util.Arrays;
 
-class Solution1 {
+class two_sum{
     public int[] twoSum(int[] nums, int target) {
 
         Arrays.sort(nums);
@@ -31,7 +31,7 @@ class Solution1 {
 
     public static void main(String[] args) {
 
-        Solution1 s1 = new Solution1();
+        two_sum s1 = new two_sum();
 
         int[] num = {1,5,3,4,2,5,6,7,8,9};
         int tr = 11;

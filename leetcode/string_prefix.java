@@ -1,3 +1,4 @@
+package leetcode;
 
 public class string_prefix {
 

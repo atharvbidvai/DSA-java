@@ -1,3 +1,4 @@
+package leetcode;
 public class sumof_num {
     int s1=0;
     

@@ -1,3 +1,4 @@
+package array;
 public class number_counter {
     public static void main(String[] args) {
         int n=1212121;

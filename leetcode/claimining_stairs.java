@@ -1,3 +1,4 @@
+package leetcode;
 public class claimining_stairs {
     int climbing(int n){
         if(n==1 || n==0){

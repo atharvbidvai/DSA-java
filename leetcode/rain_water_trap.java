@@ -1,3 +1,4 @@
+package leetcode;
 public class rain_water_trap {
     public void trap(int[] arr){
         int left =0 , right =arr.length-1;
@@ -34,7 +35,7 @@ System.out.println(total);
     }
     void main() {
         int[] arr ={0,1,0,2,1,0,1,3,2,1,2,1};
-        rain_water_trap rw=new rain_water_trap();
+        rain_water_trap rw = new rain_water_trap();
         rw.trap(arr);
     }
 }

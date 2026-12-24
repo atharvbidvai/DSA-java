@@ -1,3 +1,4 @@
+package leetcode;
 public class pow_of_num {
     void pow(double x, int n){
         double a=1;

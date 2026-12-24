@@ -1,3 +1,4 @@
+package leetcode;
 public class valid_palindrome {
     public boolean valid(String str){
         int left=0;

@@ -1,3 +1,4 @@
+package leetcode;
 import java.util.HashSet;
 
 public class happy_number {

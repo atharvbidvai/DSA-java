@@ -1,3 +1,4 @@
+package leetcode;
 public class string_palindrome {
     
     public String longestPalindrome(String s) {

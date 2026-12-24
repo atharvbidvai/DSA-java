@@ -1,3 +1,4 @@
+package basic;
 public class armstrong_number {
     public static void main(String[] args) {
         int n=153;

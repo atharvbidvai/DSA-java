@@ -1,3 +1,4 @@
+package basic;
 public class fibonacci {
 
     int fib(int n){

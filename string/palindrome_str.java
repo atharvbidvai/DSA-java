@@ -1,3 +1,4 @@
+package string;
 class Palindrome_str{
     void f(String s,int i){
         int r=s.length();
