@@ -3,3 +3,5 @@
 
 # Ignore VS Code settings (optional)
 .vscode/
+
+**/output.txt
