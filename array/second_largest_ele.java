@@ -27,6 +27,9 @@ public class second_largest_ele {
                 secondlarge=largest;
                 largest=arr[i];
             }
+            else if(arr[i]<largest && arr[i]>secondlarge){
+                secondlarge=arr[i];
+            }
         }
         System.out.println("Largest Number is:"+largest);
         System.out.println("Second Largest Number is:"+secondlarge);
@@ -61,7 +64,7 @@ public class second_largest_ele {
          System.out.println("second small Number is:"+secondsmallest);
     }
     void main() {
-        int[] arr={3,4,5,6,8,8,9,9,6,8,2,10};
+        int[] arr={3,4,5,6,8,8,9,9,6,8,2,10,11,1};
         second_largest_ele sle=new second_largest_ele();
        sle.second_large_better(arr);
        sle.second_large_optimal(arr);
