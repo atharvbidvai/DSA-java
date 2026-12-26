@@ -1,3 +1,4 @@
+package basic;
 public class recursion {
     //recursion with backtracking
     public static void f1(int i,int n){

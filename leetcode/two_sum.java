@@ -1,4 +1,4 @@
-
+package leetcode;
 import java.util.Arrays;
 
 class two_sum{
