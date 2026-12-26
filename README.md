@@ -77,7 +77,7 @@ To become a strong problem solver and prepare for software engineering roles by 
 
 ## 🔗 Coding Profile
 
-- [LeetCode](https://leetcode.com/)
+- [LeetCode](https://leetcode.com/_atharv12/)
 
 ---
 
