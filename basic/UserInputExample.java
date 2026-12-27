@@ -1,3 +1,4 @@
+package basic;
 import java.util.Scanner; // 1. Import the Scanner class
 
 public class UserInputExample {

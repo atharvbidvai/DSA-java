@@ -1,3 +1,4 @@
+package array;
 public class newton_method_sqrt {
     int sqrt(int x){
         long r = x;
