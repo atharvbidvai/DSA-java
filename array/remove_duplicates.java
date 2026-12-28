@@ -2,19 +2,14 @@ package array;
 
 import java.util.LinkedHashSet;
 
-public class remove_duplicates {
+public class remove_duplicates {         
 //refmove duplicates from array using two pointers
     void remove(int[] arr){
 
-
     int left = 0;
-
     for (int right = 1; right < arr.length; right++) {
-
         if (arr[left] != arr[right]) {
-
             left++;
-
             arr[left] = arr[right];
         }
     }
