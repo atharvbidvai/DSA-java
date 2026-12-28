@@ -12,19 +12,20 @@ public class median_of_array {
         int k=0;
         int[] arr= new int[n1+n2];
 
-       while(i<n1 && j<n2){
-        if(nums1[i]<nums2[j]){
-            arr[k++]=nums1[i++];
-        }
-        else{
-            arr[k++]=nums2[j++];
-        }
-       }
+       
        while(i<n1){
-        arr[k++]=nums1[i++];
+         if (nums1[i] < nums2[j]) {
+                arr[k++] = nums1[i++];
+            } else {
+                arr[k++] = nums2[j++];
+            }
        }
        while(j<n2){
-        arr[k++]=nums2[j++];
+         if (nums1[i] < nums2[j]) {
+                arr[k++] = nums1[i++];
+            } else {
+                arr[k++] = nums2[j++];
+            }
        }
        int len=arr.length;
        if (len % 2 == 1) {
